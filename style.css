@@ -1,0 +1,45 @@
+body {
+    background: black;
+    color: greenyellow;
+    font-family: cursive;
+    font-size: small;
+}
+
+h1 {
+    text-align: center;
+}
+
+div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+}
+
+img {
+    width: 400px;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 4px 4px rgb(173, 255, 47);
+
+    @media (max-width: 500px ) {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+form {
+    @media (max-width: 500px ) {
+        width: 200px;
+        height: 200px;
+    }
+}
+a:hover {
+    background-color: rgb(136, 22, 182);
+    color: white;
+}
+button:hover {
+    background-color: rgb(182, 27, 22);
+    color: white;
+}
